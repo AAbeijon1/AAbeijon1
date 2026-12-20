@@ -68,3 +68,9 @@ I design, build and operate production-grade data and AI systems: multi-source E
 - **GitHub:** [github.com/AAbeijon1](https://github.com/AAbeijon1)
 
 > Open to conversations about data platforms, applied AI and computer vision.
+
+---
+
+## License
+
+MIT © 2026 Alejandro Abeijón. See [`LICENSE`](./LICENSE).
